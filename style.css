@@ -1,0 +1,209 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.jogador {
+    margin-bottom: 20px;
+}
+
+.jogador label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.jogador input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #243b55;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.forca {
+    position: relative;
+    width: 200px;
+    height: 230px;
+    margin: 20px auto;
+}
+
+.poste {
+    position: absolute;
+    left: 35px;
+    top: 0;
+    width: 8px;
+    height: 210px;
+    background: #333;
+}
+
+.base {
+    position: absolute;
+    bottom: 15px;
+    left: 5px;
+    width: 100px;
+    height: 8px;
+    background: #333;
+}
+
+.corda {
+    position: absolute;
+    top: 0;
+    left: 35px;
+    width: 110px;
+    height: 8px;
+    background: #333;
+}
+
+.corda::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 8px;
+    height: 35px;
+    background: #333;
+}
+
+.cabeca {
+    display: none;
+    position: absolute;
+    top: 35px;
+    left: 128px;
+    width: 40px;
+    height: 40px;
+    border: 5px solid #222;
+    border-radius: 50%;
+}
+
+.corpo {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 146px;
+    width: 5px;
+    height: 60px;
+    background: #222;
+}
+
+.braco, .perna {
+    display: none;
+    position: absolute;
+    width: 5px;
+    height: 40px;
+    background: #222;
+}
+
+.braco {
+    top: 85px;
+}
+
+.esquerdo {
+    left: 130px;
+    transform: rotate(45deg);
+}
+
+.direito {
+    left: 160px;
+    transform: rotate(-45deg);
+}
+
+.perna {
+    top: 130px;
+}
+
+.perna.esquerda {
+    left: 135px;
+    transform: rotate(35deg);
+}
+
+.perna.direita {
+    left: 155px;
+    transform: rotate(-35deg);
+}
+
+#palavra {
+    letter-spacing: 12px;
+    margin: 20px 0;
+    color: #243b55;
+    font-size: 30px;
+}
+
+.teclado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.teclado button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background: #243b55;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.teclado button:hover:not(:disabled) {
+    background: #f39c12;
+}
+
+.teclado button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+#mensagem {
+    margin: 15px;
+    min-height: 25px;
+}
+
+button {
+    padding: 12px 25px;
+    background: #f39c12;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}

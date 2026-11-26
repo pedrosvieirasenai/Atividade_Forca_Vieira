@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎮 JOGO DA FORCA</h1>
+        <p class="subtitulo">Descubra a palavra secreta!</p>
+
+        <div class="jogador">
+            <label for="nome">Nome do jogador:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+        </div>
+
+        <div class="forca">
+            <div class="poste"></div>
+            <div class="corda"></div>
+            <div class="cabeca"></div>
+            <div class="corpo"></div>
+            <div class="braco esquerdo"></div>
+            <div class="braco direito"></div>
+            <div class="perna esquerda"></div>
+            <div class="perna direita"></div>
+            <div class="base"></div>
+        </div>
+
+        <h2 id="palavra">_ _ _ _ _</h2>
+
+        <p>Erros: <span id="erros">0</span> / 6</p>
+
+        <div id="teclado" class="teclado"></div>
+
+        <h3 id="mensagem"></h3>
+
+        <button onclick="reiniciarJogo()">
+            🔄 Novo Jogo
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
